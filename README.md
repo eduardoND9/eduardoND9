@@ -1,9 +1,6 @@
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=900&color=36BCF7&background=0D1117&center=true&vCenter=true&width=700&height=120&lines=Hola%2C+soy+Eduardo+N%C3%BA%C3%B1ez;Estudiante+de+Desarrollo+de+Aplicaciones+Web;HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+C%23"
-    alt="Hola, soy Juan Eduardo Núñez, estudiante de DAW"
-  />
+  <img src="assets/typing-tech.svg" alt="Hola, soy Eduardo Núñez" width="100%" />
 </p>
 
 ## 👨‍💻 Sobre mí
